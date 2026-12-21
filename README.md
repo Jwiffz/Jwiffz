@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Jo 👋
 
-<!--
-**Jwiffz/Jwiffz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Economics student · Systems, networks & software enthusiast · Building with AI**
 
-Here are some ideas to get you started:
+I'm a first-year economics student from Algeria with a long-standing passion for how systems work — networks, hardware, and software. I explore how technology and business fit together, and I build small projects to learn by doing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm focused on
+- 🖥️ Systems, networks, and computer hardware
+- 🤖 Building practical tools and automations with AI
+- 📈 Digital marketing and online business
+- 🌍 Preparing for international opportunities in 2027
+
+## Currently
+- Studying economics (first year)
+- Learning by building — projects will appear here as they grow
+- Volunteering with the Algerian Red Crescent (first aid trained)
+
+## Languages
+Arabic (native) · English · French · Spanish · German (learning)
+
+---
+*Open to learning, collaboration, and honest feedback.*
