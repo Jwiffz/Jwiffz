@@ -16,7 +16,7 @@ I'm a first-year economics student from Algeria with a long-standing passion for
 - Volunteering with the Algerian Red Crescent (first aid trained)
 
 ## Languages
-Arabic (native) · English · French · Spanish · German (learning)
+Arabic (native) · English (good)
 
 ---
 *Open to learning, collaboration, and honest feedback.*
